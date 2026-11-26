@@ -1,0 +1,5 @@
+@extends('errors.layout')
+@section('code', '429')
+@section('title', 'Terlalu Banyak Permintaan')
+@section('icon', 'triangle-alert')
+@section('message', 'Mohon tunggu sebentar sebelum mencoba lagi.')

@@ -1,0 +1,5 @@
+@extends('errors.layout')
+@section('code', '404')
+@section('title', 'Halaman Tidak Ditemukan')
+@section('icon', 'search')
+@section('message', 'Halaman yang Anda cari tidak ada atau sudah dipindahkan.')

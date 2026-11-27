@@ -22,5 +22,5 @@ Alur kerja utama proses pendaftaran dan penerimaan siswa baru (PPDB) berjalan me
 | **1** | Ketua PPDB | Atur gelombang, jalur, kuota, syarat dokumen |
 | **2** | Calon siswa | Buat akun, isi formulir, unggah dokumen, kirim, bayar |
 | **3** | Bendahara | Sahkan pembayaran |
-| **7** | Calon siswa | Cek hasil, bayar daftar ulang |
-| **8** | Operator/Ketua | Proses daftar ulang → siswa + NIS |
+| **4** | Calon siswa | Cek hasil, bayar daftar ulang |
+| **5** | Operator/Ketua | Proses daftar ulang → siswa + NIS |
